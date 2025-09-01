@@ -1,0 +1,109 @@
+body {
+  background-color: #111;
+  font-family: 'Poppins', Sans-Serif;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.wrapper{
+  background: rgb(40,40,40) ;
+  width: 330px;
+  height: 1850px;
+  border-radius: 15px;
+}
+.judul{
+  font-size: 20px;
+  color: white;
+  padding: 15px;
+}
+.judul::after {
+  content: "";
+  display: block;
+  width: 40px;       /* panjang garis */
+  height: 4px;       /* ketebalan garis */
+  background-color: gold; /* warna garis */
+  margin-top: 6px;   /* jarak antara teks dan garis */
+  border-radius: 10px; /* biar ujungnya agak bulat */
+}
+.kalimat{
+  padding: 15px;
+  color: white;
+}
+.ky{
+  padding: 15px;
+  color: white;
+  font-size: 20px;
+}
+
+.card{
+  background:#333333;
+  width: 300px;
+  height: 250px;
+  border-radius: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.gambar{
+  height: 55px;
+  width: 55px;
+}
+.jaringan{
+  color: white;
+  text-align: center;
+  margin-top: 1px;
+}
+.carddua{
+  background:#333333;
+  width: 300px;
+  height: 240px;
+  border-radius: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.trt{
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+ .gambart{
+ height: 54px;
+  width: 54px; 
+}
+
+.cardtiga{
+  background:#333333;
+  width: 300px;
+  height: 240px;
+  border-radius: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.kd{
+ color: white;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.gambard{
+  height: 45px;
+  width: 45px;
+}
+/* Responsive untuk tablet */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr); /* jadi 2 kolom */
+  }
+}
+
+/* Responsive untuk HP */
+@media (max-width: 480px) {
+  .container {
+    grid-template-columns: 1fr; /* jadi 1 kolom full */
+  }
+}
